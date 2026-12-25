@@ -20,4 +20,3 @@ Crafted with modern design principles and responsiveness, this site showcases my
 ---
 
 ## 📁 Folder Structure
-
